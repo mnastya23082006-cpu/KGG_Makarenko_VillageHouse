@@ -27,7 +27,7 @@ Renderer.h и Renderer.cpp — буферы, загрузка ресурсов �
 Obj.cpp — чтение координат вершин, индексов и имён материалов из OBJ.
 В shaders находятся scene.vert и scene.frag. В textures — пять PNG.
 
-МОДЕЛИ ИЗ OPENGAMEART
+МОДЕЛИ 
 Скамейка — Kenney, Furniture Kit (Furniture Pack 1.0), models/bench.obj
 https://opengameart.org/content/furniture-kit
 Дуб — Kenney, Nature Kit 2.1, models/tree_oak.obj
